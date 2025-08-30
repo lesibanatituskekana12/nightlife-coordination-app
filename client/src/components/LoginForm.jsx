@@ -1,0 +1,3 @@
+export default function LoginForm() {
+  return <form><input placeholder="Username"/><input type="password" placeholder="Password"/><button>Login</button></form>;
+}
